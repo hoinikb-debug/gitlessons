@@ -1,4 +1,14 @@
+<<<<<<< HEAD
 token.js
 .env
 .vscode/
 *.log
+=======
+﻿token.js
+.env
+
+.vscode/
+
+
+*.logtoken.js
+>>>>>>> 54110e26272ad33b7ef358e79657ca24b6046d47
